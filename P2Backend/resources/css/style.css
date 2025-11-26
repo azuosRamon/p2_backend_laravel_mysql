@@ -1,0 +1,17 @@
+    .body{
+        color: #fefefe;
+        background-color: #ff0000;
+    }
+    .menu{
+        color: #00ffffff;
+        font-weight: bold;
+    }
+    .botao{
+        background: #222;
+        color: #fefefe;
+        border: 2px solid #fefefe
+    }
+    .table{
+        background-color: #222;
+        color: #fefefe;
+    }
